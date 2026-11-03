@@ -7,7 +7,7 @@
 <meta name="description" content="Research projects and publications of Irene Martínez: shared mobility, traffic flow theory, managed lanes, transport equity.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=10">
 </head>
 <body>
 
@@ -19,13 +19,11 @@
         <li><a href="index.html">Home</a></li>
         <li class="has-dropdown active">
           <a href="research.html">Research</a>
-          <ul class="dropdown"><li><a href="urbanmoves.html">UrbanMOVES</a></li><li><a href="research.html#publications">Publications</a></li></ul>
+          <ul class="dropdown"><li><a href="urbanmoves.html">UrbanMOVES</a></li><li><a href="relative-space.html">Relative space and the bathtub model</a></li><li><a href="research.html#publications">Publications</a></li><li><a href="research.html#dissemination">Conferences</a></li></ul>
         </li>
         <li><a href="teaching.html">Teaching</a></li>
-        <li class="has-dropdown">
-          <a href="supervision.html">Supervision</a>
-          <ul class="dropdown"><li><a href="positions.html">Positions / Topics</a></li></ul>
-        </li>
+        <li><a href="supervision.html">Team &amp; Supervision</a></li>
+        <li><a href="positions.html">Vacancies &amp; MSc Thesis Topics</a></li>
         <li class="has-dropdown">
           <a href="events.html">Scientific Events &amp; Workshops</a>
           <ul class="dropdown"><li><a href="events.html#invited-talks">Invited Talks</a></li><li><a href="events.html#organisation">Organisation</a></li></ul>
@@ -56,6 +54,16 @@
         <p class="meta">NWO Veni TTW · 2025–2029</p>
         <p>Addressing the urgent need for efficient tools to assess the impact of Shared Urban Mobility Systems (SUMS) — such as ride-pooling and vehicle-sharing — on congested urban transportation networks.</p>
         <p><a href="urbanmoves.html">Project page →</a></p>
+      </div>
+    </div>
+
+    <div class="card card-with-figure">
+      <div class="card-figure-side"><img src="images/bathtub-network-web.png" alt="Drawing: a city road network seen from above, with trips (location pins, data and documents) pouring down into a clawfoot bathtub" style="object-fit: contain; background: white; padding: 6px;"></div>
+      <div class="card-body">
+        <h3>Relative space and the bathtub model</h3>
+        <p class="meta">Animated explainer · based on J8 and J10</p>
+        <p>An animation of how trips on a road network collapse into one virtual road, the relative space of the agent-based bathtub model, and why trips leave in order of their characteristic distance rather than first-in-first-out.</p>
+        <p><a href="relative-space.html">See the animation →</a></p>
       </div>
     </div>
 
@@ -99,7 +107,7 @@
       </div>
     </div>
 
-    <div class="pub-card">
+    <div class="pub-card" id="j10">
       <div class="pub-card-figure"><img src="images/icon-j10-web.jpg" alt="3D surface plot of N(t,x), the solution used in the monotone-surfaces bathtub model"></div>
       <div class="pub-card-body">
         <p class="pub-card-title"><span class="pub-tag">J10</span> Monotone three-dimensional surfaces and equivalent formulations of the generalized bathtub model</p>
@@ -119,7 +127,7 @@
       </div>
     </div>
 
-    <div class="pub-card">
+    <div class="pub-card" id="j8">
       <div class="pub-card-figure"><img src="images/priority-queue-web.png" alt="Priority-queue bathtub model diagram"></div>
       <div class="pub-card-body">
         <p class="pub-card-title"><span class="pub-tag">J8</span> Priority Queue Formulation of Agent-Based Bathtub Model for Network Trip Flows in the Relative Space</p>
@@ -207,33 +215,52 @@
       <p class="muted small">Peer-reviewed conference papers and proceedings, grouped by event. Supervised MSc students and PhD candidates are marked with an asterisk (*). Workshops and other activities that I (co-)organised are under <a href="events.html#organisation">Scientific Events &amp; Workshops → Organisation</a>.</p>
 
       <details class="year-group" open>
-        <summary>2026 <span class="year-count muted">(4 papers)</span></summary>
+        <summary>2026 <span class="year-count muted">(6 papers)</span></summary>
 
         <div class="event-card">
           <h3>14th Symposium of the European Association for Research in Transportation — hEART</h3>
-          <p class="meta">Paris, France · 2026</p>
+          <p class="meta">Paris, France · Sep 2026 · Podium (C28) · Poster (C26, C27)</p>
 
-          <div class="event-paper" id="c26">
-            <p class="event-paper-title"><span class="pub-tag">C26</span> Detecting Structural Changes in Urban Road Network Performance: A Kernel-Based Hierarchical Change Point Detection Framework</p>
+          <div class="event-paper" id="c28">
+            <p class="event-paper-title"><span class="pub-tag">C28</span> Detecting Structural Changes in Urban Road Network Performance: A Kernel-Based Hierarchical Change Point Detection Framework</p>
             <p class="event-paper-authors">by Viel*, Martínez, and Leclercq</p>
           </div>
-          <div class="event-paper" id="c25">
-            <p class="event-paper-title"><span class="pub-tag">C25</span> Seamless borders? The transfer effect of cross-border travel in Europe</p>
+          <div class="event-paper" id="c27">
+            <p class="event-paper-title"><span class="pub-tag">C27</span> Seamless borders? The transfer effect of cross-border travel in Europe</p>
             <p class="event-paper-authors">by Lee*, Martínez, Xin and Cats</p>
           </div>
-          <div class="event-paper" id="c24">
-            <p class="event-paper-title"><span class="pub-tag">C24</span> On Capturing Region-specific Effects of Traffic-state-dependent Trip Distances in Multi-region Bathtub Models</p>
+          <div class="event-paper" id="c26">
+            <p class="event-paper-title"><span class="pub-tag">C26</span> On Capturing Region-specific Effects of Traffic-state-dependent Trip Distances in Multi-region Bathtub Models</p>
             <p class="event-paper-authors">by Guo*, Martínez, Correia and van Arem</p>
           </div>
         </div>
 
         <div class="event-card">
           <h3>7th Symposium on Management of Future Motorway and Urban Traffic Systems</h3>
-          <p class="meta">Naples, Italy · 2026</p>
-          <div class="event-paper" id="c23">
-            <p class="event-paper-title"><span class="pub-tag">C23</span> Quantifying Driver Workload at Unsignalized Intersections Based on Traffic Context: Insights for Driver Models</p>
+          <p class="meta">Naples, Italy · Sep 2026 · Podium</p>
+          <div class="event-paper" id="c25">
+            <p class="event-paper-title"><span class="pub-tag">C25</span> Quantifying Driver Workload at Unsignalized Intersections Based on Traffic Context: Insights for Driver Models</p>
             <p class="event-paper-authors">by Wang*, Schakel, Martínez, He, Calvert and van Lint</p>
             <p class="event-paper-note">There is a journal publication associated with this work — check it here: <a href="https://doi.org/10.2139/ssrn.6850163">doi.org/10.2139/ssrn.6850163</a> (J12, currently under review)</p>
+          </div>
+        </div>
+
+        <div class="event-card">
+          <h3>8th Bridging Transportation Researchers Conference — BTR #8</h3>
+          <p class="meta">Online · Aug 2026 · Online presentation</p>
+          <div class="event-paper" id="c24">
+            <p class="event-paper-title"><span class="pub-tag">C24</span> How Can Traffic Congestion Policies Improve Social Equity without Compromising Travel Demand?</p>
+            <p class="event-paper-authors">by Alrawahi*, Martínez and Calvert</p>
+          </div>
+        </div>
+
+        <div class="event-card">
+          <h3>International System Dynamics Conference — ISDC 2026</h3>
+          <p class="meta">Delft, the Netherlands · Jul 2026</p>
+          <div class="event-paper" id="c23">
+            <p class="event-paper-title"><span class="pub-tag">C23</span> System Dynamics-DEMATEL Combined Approach to Study the Impact of Integrated Travel Demand Management Policies on Traffic Congestion and Social Equity</p>
+            <p class="event-paper-authors">by Alrawahi*, Martínez and Calvert</p>
+            <p class="event-paper-note">Abstract: <a href="https://proceedings.systemdynamics.org/2026/abstracts/1264.html">proceedings.systemdynamics.org</a></p>
           </div>
         </div>
 
@@ -244,7 +271,7 @@
 
         <div class="event-card">
           <h3>Transportation Research Board (TRB) 104th Annual Meeting</h3>
-          <p class="meta">Washington D.C., USA · 2025</p>
+          <p class="meta">Washington D.C., USA · Jan 2025 · Poster</p>
           <div class="event-paper" id="c22">
             <p class="event-paper-title"><span class="pub-tag">C22</span> Impact of Trip Distance Distribution Time Dependency and Aggregation Levels in Bathtub Models — A Comparative Simulation Analysis</p>
             <p class="event-paper-authors">by Guo*, Martínez, Correia and van Arem</p>
@@ -258,7 +285,7 @@
 
         <div class="event-card">
           <h3>Transportation Research Board (TRB) Symposium on Managed Lanes</h3>
-          <p class="meta">Irvine, California, USA · 2024</p>
+          <p class="meta">Irvine, California, USA · Aug 2024 · Poster</p>
           <div class="event-paper" id="c21">
             <p class="event-paper-title"><span class="pub-tag">C21</span> Dynamic Distance-based Pricing for High Occupancy Toll Lanes: A Generalized Bathtub Model Approach</p>
             <p class="event-paper-authors">by Martínez, and Jin</p>
@@ -268,7 +295,7 @@
 
         <div class="event-card">
           <h3>International Symposium on Transportation and Traffic Theory (ISTTT)</h3>
-          <p class="meta">Ann Arbor, Michigan, USA · 2024</p>
+          <p class="meta">Ann Arbor, Michigan, USA · Jul 2024 · Podium</p>
           <div class="event-paper">
             <p class="event-paper-title"><span class="pub-tag">C20</span> Priority Queue Formulation of Agent-Based Bathtub Model for Network Trip Flows in the Relative Space</p>
             <p class="event-paper-authors">by Martínez, and Jin</p>
@@ -278,7 +305,7 @@
 
         <div class="event-card">
           <h3>12th Symposium of the European Association for Research in Transportation — hEART</h3>
-          <p class="meta">Aalto, Finland · 2024</p>
+          <p class="meta">Espoo, Finland · Jun 2024 · Poster</p>
           <div class="event-paper" id="c19">
             <p class="event-paper-title"><span class="pub-tag">C19</span> From Network Topology to Traffic: An Investigation of the Relationship Between Network Topological Features and Traffic Data</p>
             <p class="event-paper-authors">by Behrouzi*, Krishnakumari, Martínez, Romero, Hoogendoorn, van Lint</p>
@@ -292,7 +319,7 @@
 
         <div class="event-card">
           <h3>IEEE Intelligent Transportation Systems Conference (ITSC)</h3>
-          <p class="meta">Bilbao, Spain · 2023</p>
+          <p class="meta">Bilbao, Spain · Sep 2023 · Podium</p>
           <div class="event-paper">
             <p class="event-paper-title"><span class="pub-tag">C18</span> Mitigation of stop-and-go traffic waves with intelligent vehicles at low market penetration rates</p>
             <p class="event-paper-authors">by Martínez</p>
@@ -302,7 +329,7 @@
 
         <div class="event-card">
           <h3>TFTC Summer Meeting</h3>
-          <p class="meta">Amsterdam, The Netherlands · 2023</p>
+          <p class="meta">Amsterdam, The Netherlands · Jul 2023 · Podium</p>
           <div class="event-paper">
             <p class="event-paper-title"><span class="pub-tag">C17</span> Reduction of Capacity Drop at Sag and Tunnel Bottlenecks through Connected Vehicles</p>
             <p class="event-paper-authors">by Wu* and Martínez</p>
@@ -311,7 +338,7 @@
 
         <div class="event-card">
           <h3>Transportation Research Board (TRB) 102nd Annual Meeting</h3>
-          <p class="meta">Washington D.C., USA · 2023</p>
+          <p class="meta">Washington D.C., USA · Jan 2023 · Poster</p>
           <div class="event-paper">
             <p class="event-paper-title"><span class="pub-tag">C16</span> On Down-Scaling of the Agent-Based Bathtub Model with Generic Demand Patterns</p>
             <p class="event-paper-authors">by Martínez, and Jin</p>
@@ -326,7 +353,7 @@
 
         <div class="event-card">
           <h3>International Symposium on Transportation and Traffic Theory (ISTTT)</h3>
-          <p class="meta">(Online) Beijing, China · 2022</p>
+          <p class="meta">(Online) Beijing, China · Jul 2022 · Online presentation</p>
           <div class="event-paper" id="c15">
             <p class="event-paper-title"><span class="pub-tag">C15</span> Compartmental model and fleet-size management for shared mobility systems with for-hire vehicles</p>
             <p class="event-paper-authors">by Jin, Martínez and Menendez</p>
@@ -336,7 +363,7 @@
 
         <div class="event-card">
           <h3>Transportation Research Board (TRB) 101st Annual Meeting</h3>
-          <p class="meta">Washington D.C., USA · 2022</p>
+          <p class="meta">Washington D.C., USA · Jan 2022 · Poster</p>
           <div class="event-paper" id="c14">
             <p class="event-paper-title"><span class="pub-tag">C14</span> Stationary States and Capacity Drop at Lane-Drop Bottlenecks with the Intelligent Driver Model</p>
             <p class="event-paper-authors">by Martínez, Markantonakis, Papamichail, Papageorgiou and Jin</p>
@@ -350,7 +377,7 @@
 
         <div class="event-card">
           <h3>International Symposium on Transportation Data and Modelling (ISTDM)</h3>
-          <p class="meta">2021</p>
+          <p class="meta">Online · Jun 2021 · Online presentation</p>
           <div class="event-paper" id="c13">
             <p class="event-paper-title"><span class="pub-tag">C13</span> Trip Length Distribution of TNC Trips: Based on Empirical Data in Chicago</p>
             <p class="event-paper-authors">by Martínez and Jin</p>
@@ -360,7 +387,7 @@
 
         <div class="event-card">
           <h3>Transportation Research Board (TRB) 100th Annual Meeting</h3>
-          <p class="meta">Washington D.C., USA · 2021</p>
+          <p class="meta">Washington D.C., USA · Jan 2021 · Poster (both papers: C12, C11)</p>
           <div class="event-paper" id="c12">
             <p class="event-paper-title"><span class="pub-tag">C12</span> Calibration of time-dependent trip distance distribution with for-hire vehicle trips in Chicago</p>
             <p class="event-paper-authors">by Martínez and Jin</p>
@@ -380,7 +407,7 @@
 
         <div class="event-card">
           <h3>Transportation Research Board (TRB) Workshop on Traffic Simulation and Connected and Autonomous Vehicle Modeling</h3>
-          <p class="meta">Irvine, CA, USA · 2020</p>
+          <p class="meta">Irvine, CA, USA / Online · Nov 2020 · Online presentation</p>
           <div class="event-paper" id="c10">
             <p class="event-paper-title"><span class="pub-tag">C10</span> Efficient agent-based model for trip flow analysis at the network level</p>
             <p class="event-paper-authors">by Martínez and Jin</p>
@@ -390,7 +417,7 @@
 
         <div class="event-card">
           <h3>Transportation Research Board (TRB) 99th Annual Meeting</h3>
-          <p class="meta">Washington D.C., USA · 2020</p>
+          <p class="meta">Washington D.C., USA · Jan 2020 · Poster</p>
           <div class="event-paper" id="c9">
             <p class="event-paper-title"><span class="pub-tag">C9</span> Improving urban multi-modal transport system through congestion pricing and bus fleet sizing: Bi-modal network fundamental diagram modeling approach</p>
             <p class="event-paper-authors">by Martínez, Hyland, and Jin</p>
@@ -404,7 +431,7 @@
 
         <div class="event-card">
           <h3>Euro Working Group on Transportation (EWGT)</h3>
-          <p class="meta">Barcelona, Spain · 2019 · Podium</p>
+          <p class="meta">Barcelona, Spain · Sep 2019 · Podium</p>
           <div class="event-paper" id="c8">
             <p class="event-paper-title"><span class="pub-tag">C8</span> Stochastic LWR model with heterogeneous vehicles: Theory and application for autonomous vehicles</p>
             <p class="event-paper-authors">by Martínez and Jin</p>
@@ -414,7 +441,7 @@
 
         <div class="event-card">
           <h3>International Symposium on Transportation and Traffic Theory (ISTTT)</h3>
-          <p class="meta">Lausanne, Switzerland · 2019</p>
+          <p class="meta">Lausanne, Switzerland · Jul 2019 · Poster</p>
           <div class="event-paper" id="c7">
             <p class="event-paper-title"><span class="pub-tag">C7</span> Continuum car-following model of capacity drop at sag and tunnel bottlenecks</p>
             <p class="event-paper-authors">by Wada, Martínez, and Jin</p>
@@ -424,7 +451,7 @@
 
         <div class="event-card">
           <h3>Transportation Research Board (TRB) 98th Annual Meeting</h3>
-          <p class="meta">Washington D.C., USA · 2019</p>
+          <p class="meta">Washington D.C., USA · Jan 2019 · Poster (both papers: C6, C5)</p>
           <div class="event-paper" id="c6">
             <p class="event-paper-title"><span class="pub-tag">C6</span> A stochastic LWR model with heterogeneous time gaps: Theory, Applications and Simulations</p>
             <p class="event-paper-authors">by Martínez, Alcoba and Jin</p>
@@ -442,7 +469,7 @@
 
         <div class="event-card">
           <h3>International Symposium of Transport Simulation</h3>
-          <p class="meta">Matsuyama, Japan · 2018 · Podium</p>
+          <p class="meta">Matsuyama, Japan · Aug 2018 · Podium</p>
           <div class="event-paper" id="c4">
             <p class="event-paper-title"><span class="pub-tag">C4</span> Impact of VSL location on capacity drop: A case of sag and tunnel bottleneck</p>
             <p class="event-paper-authors">by Martínez and Jin</p>
@@ -452,7 +479,7 @@
 
         <div class="event-card">
           <h3>Transportation Research Board (TRB) 97th Annual Meeting</h3>
-          <p class="meta">Washington D.C., USA · 2018</p>
+          <p class="meta">Washington D.C., USA · Jan 2018 · Poster</p>
           <div class="event-paper" id="c3">
             <p class="event-paper-title"><span class="pub-tag">C3</span> Optimal location of variable speed limit application areas</p>
             <p class="event-paper-authors">by Martínez and Jin</p>
@@ -467,7 +494,7 @@
 
         <div class="event-card">
           <h3>1st Symposium on Management of Future Motorway and Urban Traffic Systems (MFTS)</h3>
-          <p class="meta">Chania, Greece · 2016</p>
+          <p class="meta">Chania, Greece · Jun 2016</p>
           <div class="event-paper" id="c2">
             <p class="event-paper-title"><span class="pub-tag">C2</span> Effects of low speed limits on motorway traffic: Some empirical findings</p>
             <p class="event-paper-authors">by Soriguera, Martínez, Sala and Menendez</p>
@@ -482,7 +509,7 @@
 
         <div class="event-card">
           <h3>Transportation Research Board (TRB) 94th Annual Meeting</h3>
-          <p class="meta">Washington D.C., USA · 2015</p>
+          <p class="meta">Washington D.C., USA · Jan 2015 · Poster</p>
           <div class="event-paper" id="c1">
             <p class="event-paper-title"><span class="pub-tag">C1</span> Experimenting with dynamic speed limits on freeways</p>
             <p class="event-paper-authors">by Soriguera, Martínez and Menendez</p>
@@ -510,6 +537,6 @@
   <p>Irene Martínez · Assistant Professor, TU Delft · Transport &amp; Planning</p>
 </footer>
 
-<script src="js/main.js?v=1"></script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>

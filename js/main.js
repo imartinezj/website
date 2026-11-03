@@ -65,4 +65,21 @@ document.addEventListener("DOMContentLoaded", function () {
       oldNewsSection.style.display = "none";
     }
   })();
+
+  // Open any collapsed <details> that contains the #anchor being linked to
+  // (e.g. events.html#itsc2026-workshop sits inside the collapsed "Past" dropdown).
+  function openAnchorTarget() {
+    if (!location.hash) return;
+    var target;
+    try { target = document.querySelector(location.hash); } catch (e) { return; }
+    if (!target) return;
+    var el = target.parentElement;
+    while (el) {
+      if (el.tagName === "DETAILS") el.open = true;
+      el = el.parentElement;
+    }
+    target.scrollIntoView();
+  }
+  openAnchorTarget();
+  window.addEventListener("hashchange", openAnchorTarget);
 });

@@ -110,6 +110,9 @@ li { margin-bottom: 0.4em; }
 }
 
 .site-nav > ul > li { position: relative; }
+/* v13: keep each nav label on one line; wrap whole items (not words) when the bar is too long */
+.site-nav > ul { gap: 1.1rem; flex-wrap: wrap; justify-content: flex-end; row-gap: 0.2rem; }
+.site-nav > ul > li > a, .site-title { white-space: nowrap; }
 
 /* Dropdown submenus must NOT inherit the top-level flex row —
    this was the bug making them render as a permanently-visible horizontal bar. */
@@ -674,6 +677,115 @@ details.collapsible > summary:hover::after { color: var(--color-accent); border-
   padding: 1rem 1.2rem;
   margin: 1.5rem 0;
 }
+
+/* ---------- Project page header (urbanmoves.html) ---------- */
+
+/* Small pill buttons under the title that jump to sections further down */
+.jump-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: -0.2rem 0 1rem; }
+.jump-links a {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  border-radius: 999px;
+  padding: 0.15em 0.9em;
+}
+.jump-links a:hover { background: var(--color-accent); color: white; border-color: var(--color-accent); }
+
+/* Duration · Funder · Grant ID on one compact line */
+.project-facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.6rem;
+  font-size: 0.85rem;
+  color: var(--color-text);
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 0.45rem 0.8rem;
+  margin-bottom: 1.8rem;
+}
+.project-facts .label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+  margin-right: 0.25em;
+}
+.project-facts .sep { color: var(--color-text-muted); }
+
+/* Smaller figure floated right, text wraps around it */
+.figure-right {
+  float: right;
+  width: 300px;
+  margin: 0.3rem 0 1rem 1.5rem;
+}
+@media (max-width: 620px) {
+  .figure-right { float: none; width: 100%; max-width: 360px; margin: 0 auto 1.5rem; }
+}
+/* News is the page's first h2, so restore the divider that h2:first-of-type removes */
+.project-facts ~ #news { clear: both; margin-top: 2.6em; padding-top: 0.4em; border-top: 1px solid var(--color-border); }
+
+/* ---------- Relative space page (relative-space.html) ---------- */
+
+/* Bathtub drawing + reference links, floated into the top-right corner of the intro */
+.corner-card {
+  float: right;
+  width: 190px;
+  margin: 0.2rem 0 1rem 1.5rem;
+  padding: 0.9rem 1rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: white;
+  text-align: center;
+}
+.corner-card img { width: 100%; height: auto; display: block; margin-bottom: 0.5rem; }
+.corner-card .meta { font-size: 0.8rem; color: var(--color-text-muted); margin-bottom: 0.4em; }
+.corner-card .researcher-links { justify-content: center; }
+@media (max-width: 560px) {
+  .corner-card { float: none; width: 100%; max-width: 260px; margin: 0 auto 1.5rem; }
+}
+
+/* The animation breaks out of the 880px text column so the canvas text stays readable */
+.rs-dashboard {
+  --surface: #ffffff; --surface2: #eef1f5; --border: #d9dee6;
+  --text: #1c1c1a; --muted: #55534d; --grid: #e3e7ee;
+  --accent: #006C8C;
+  clear: both;
+  width: min(1200px, calc(100vw - 32px));
+  margin: 1.5rem 0 2rem 50%;
+  transform: translateX(-50%);
+}
+.rs-dashboard canvas {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: white;
+}
+.rs-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+.rs-controls button {
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 4px 11px;
+  cursor: pointer;
+}
+.rs-controls button:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.rs-controls input[type=range] { flex: 1; min-width: 160px; accent-color: var(--color-accent); }
+.rs-dashboard .note { color: var(--color-text-muted); font-size: 0.85rem; margin-top: 0.4rem; }
 
 /* ---------- Responsive nav ---------- */
 
